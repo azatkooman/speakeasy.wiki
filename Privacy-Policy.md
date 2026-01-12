@@ -2,34 +2,29 @@
 
 **Last Updated: January 11, 2026**
 
-SpeakEasy AAC ("we," "our," or "us") is committed to protecting the privacy of our users, including children and individuals using Augmentative and Alternative Communication (AAC). This Privacy Policy explains how we handle information in our application.
+**SpeakEasy AAC** ("we," "our," or "us") is committed to protecting the privacy of our users, including children and individuals using Augmentative and Alternative Communication (AAC). This Privacy Policy explains how we handle information in our application.
 
-1. No Data Collection (Offline First)
+**1. No Data Collection (Offline First)**
 SpeakEasy AAC operates entirely offline. We do not transmit, store, or sell your personal data to any external servers, cloud services, or third parties. All data created within the app remains strictly on your specific device.
 
-2. Information You Provide
+**2. Information You Provide**
 To function as a communication aid, the app allows users (parents, therapists, or individuals) to create local profiles.
 
-Child/User Profiles: You may enter a Name and Age to customize the experience. This information is stored locally on your device's internal database. We (the developers) have no access to this information.
+* **Child/User Profiles:** You may enter a Name and Age to customize the experience. This information is stored locally on your device's internal database. We (the developers) have no access to this information.
+* **Custom Content:** You may create custom AAC cards using images and audio. This content is stored securely in your device's file system.
 
-Custom Content: You may create custom AAC cards using images and audio. This content is stored securely in your device's file system.
-
-3. Device Permissions
+**3. Device Permissions**
 To provide full functionality, SpeakEasy AAC requires specific permissions. These are used only for the features described below:
 
-Microphone: Used strictly to record custom voice audio for AAC cards (e.g., recording a parent's voice saying "I want water"). These recordings are stored locally and are never uploaded or analyzed.
+* **Microphone:** Used strictly to record custom voice audio for AAC cards (e.g., recording a parent's voice saying "I want water"). These recordings are stored locally and are never uploaded or analyzed.
+* **Camera & Photo Library:** Used to allow you to take photos or select images to create custom flashcards.
+* **Storage/File System:** Used to save your profiles, boards, custom images, and audio recordings to the device.
 
-Camera & Photo Library: Used to allow you to take photos or select images to create custom flashcards.
-
-Storage/File System: Used to save your profiles, boards, custom images, and audio recordings to the device.
-
-4. Children’s Privacy
+**4. Children’s Privacy**
 Our app is designed for use by children (Ages 2+) and vulnerable adults.
 
 We comply with COPPA (Children's Online Privacy Protection Act).
-
 We do not knowingly collect, use, or share personal information from children under 13 online.
-
 Since the app is offline, no data is ever transmitted from the child's device to us or anyone else.
 
 5. No Advertising or Tracking
