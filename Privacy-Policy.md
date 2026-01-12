@@ -23,26 +23,25 @@ To provide full functionality, SpeakEasy AAC requires specific permissions. Thes
 **4. Children’s Privacy**
 Our app is designed for use by children (Ages 2+) and vulnerable adults.
 
-We comply with COPPA (Children's Online Privacy Protection Act).
-We do not knowingly collect, use, or share personal information from children under 13 online.
-Since the app is offline, no data is ever transmitted from the child's device to us or anyone else.
+* We comply with COPPA (Children's Online Privacy Protection Act).
+* We do not knowingly collect, use, or share personal information from children under 13 online.
+* Since the app is offline, no data is ever transmitted from the child's device to us or anyone else.
 
-5. No Advertising or Tracking
-No Ads: SpeakEasy AAC does not display any advertising.
+**5. No Advertising or Tracking**
+* No Ads: SpeakEasy AAC does not display any advertising.
+* No Analytics: We do not use third-party analytics software (like Google Analytics or Firebase) to track user behavior or location.
 
-No Analytics: We do not use third-party analytics software (like Google Analytics or Firebase) to track user behavior or location.
-
-6. Data Security
+**6. Data Security**
 We prioritize the security of your locally stored data. We utilize the native security sandboxing provided by the Android and iOS operating systems to ensure that other apps cannot access your SpeakEasy AAC data without your permission.
 
-7. Data Deletion
+**7. Data Deletion**
 Since all data is stored locally:
 
-You can delete a specific Child Profile within the app settings, which will erase that profile's data from the database.
-
-Uninstalling the application will permanently delete all data, images, and recordings associated with the app from your device.
+* You can delete a specific Child Profile within the app settings, which will erase that profile's data from the database.
+* Uninstalling the application will permanently delete all data, images, and recordings associated with the app from your device.
 
 8. Contact Us
+
 If you have any questions about this Privacy Policy, please contact us at:
 
 Email: azatkooman@gmail.com
