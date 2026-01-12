@@ -40,8 +40,7 @@ Since all data is stored locally:
 * You can delete a specific Child Profile within the app settings, which will erase that profile's data from the database.
 * Uninstalling the application will permanently delete all data, images, and recordings associated with the app from your device.
 
-8. Contact Us
+**8. Contact Us**
 
 If you have any questions about this Privacy Policy, please contact us at:
-
 Email: azatkooman@gmail.com
