@@ -49,5 +49,4 @@ Since all data is stored locally:
 
 **8. Contact Us**
 
-If you have any questions about this Privacy Policy, please contact us at:
-Email: azatkooman@gmail.com
+If you have any questions about this Privacy Policy, please contact us at: azatkooman@gmail.com
